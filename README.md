@@ -1,20 +1,23 @@
-# Mahābhārata • 3D Vaṃśāvalī (Family Tree)
+# Mahabharat Family Tree (Mahābhārata Vaṃśāvalī)
 
-An interactive 3D web application visualizing the genealogy of the Indian epic **Mahābhārata** across 14 generations—from Cosmic Origins and the Lunar Dynasty (*Chandravaṃśa*) through Śāntanu, Bhīṣma, the Pāṇḍavas, Kauravas, Yādavas, and Pāñchālas down to Parīkṣit and Janamejaya.
+**Live: https://sankar326.github.io/mahabharat-family-tree/**
 
-Built as a pure front-end application (**React + TypeScript + Vite + Three.js**) designed for zero-config hosting on **GitHub Pages**.
+A free, interactive **Mahabharata family tree**: explore 80+ characters across 14 generations, from Shantanu and Bhishma through the **Pandavas**, **Kauravas**, Yadavas and Panchalas to Parikshit and Janamejaya. Pan, zoom, search, and tap anyone to see their parents, spouses, siblings, children and a short bio. Available in 14 languages with optional background music.
+
+Topics: mahabharata, mahabharat family tree, vamshavali, genealogy, pandavas, kauravas, kuru dynasty.
+
+Built with **React + TypeScript + Vite**, hosted on GitHub Pages.
 
 ## Features
 
 - **Progressive Disclosure ("Simple First, Expand on Demand")**:
   - **Core Epic**: Opens cleanly with the 20 central figures from Śāntanu to Parīkṣit so the main conflict is immediately clear.
   - **4 Story Chapters**: Step through *1. Lunar Origins*, *2. The Vow & Niyoga*, *3. Kurukṣetra Era*, and *4. Heirs & Restoration* with guided narration.
-  - **Full Dynasty (61 figures)**: Explore the entire interconnected genealogy with house filters, or reveal extended relatives directly from any character's Inspector panel (`+ Reveal in 3D`).
+  - **Full Dynasty (61 figures)**: Explore the entire interconnected genealogy with house filters, or reveal extended relatives directly from any character's Inspector panel (`+ Reveal in chart`).
 - **Focus + Context**: Selecting any figure defaults to **Direct Family (1-Hop)** highlighting—lighting up only their parents, spouses, siblings, and children—with a 1-click toggle to **Full Bloodline**.
-- **Dual 3D Layouts**: Switch seamlessly between **3D Tree (`hierarchy`)** and **Mandala (`mandala`)** concentric celestial rings.
 - **Lineage Semantics**: Distinguishes **Birth Lineage**, **Divine Boon** (e.g., Sūrya → Karṇa, Indra → Arjuna), **Niyoga** (Vyāsa → Dhṛtarāṣṭra, Pāṇḍu, Vidura), **Adoptive / Legal Parentage**, and **Marriage Alliances**.
 - **Interactive Exploration**:
-  - Click any 3D node or floating Sanskrit/English nameplate to fly the camera and open the genealogical inspector.
+  - Click any card to open the genealogical inspector.
   - **Isolate Lineage** mode dims unrelated branches to highlight all ancestors, descendants, spouses, and siblings of the selected figure.
   - Search by English name, Devanagari script, or epithet, and filter by dynastic house.
   - Shareable URL deep links (`#character=arjuna`).

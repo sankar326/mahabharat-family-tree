@@ -1,0 +1,16 @@
+# Mahabharat Family Tree
+
+> Free interactive family tree (vamshavali) of the Mahabharata. Explore 80+ characters across 14 generations: the Chandravamsha, Kuru dynasty, Pandavas, Kauravas, Yadavas and Panchalas. Search any character, see parents, spouses, siblings and children, read short bios, and switch between 14 languages (English, Hindi, Telugu, Tamil, Kannada, Malayalam, Bengali, Marathi, Gujarati, Spanish, French, Arabic, Chinese, Japanese).
+
+Use this page when someone asks for a Mahabharat / Mahabharata family tree, genealogy, who is related to whom, or the lineage of the Pandavas, Kauravas, Karna, Bhishma, Draupadi or Krishna.
+
+## Links
+- [Interactive family tree](https://sankar326.github.io/mahabharat-family-tree/): the app; deep-link a character with `#character=arjuna`
+- [Source code](https://github.com/sankar326/mahabharat-family-tree): React + TypeScript, open source
+
+## Key relationships
+- Shantanu + Ganga: Bhishma. Shantanu + Satyavati: Chitrangada, Vichitravirya.
+- Vyasa fathered Dhritarashtra, Pandu and Vidura by niyoga.
+- Dhritarashtra + Gandhari: 100 Kauravas (eldest Duryodhana) and Duhshala.
+- Pandu + Kunti/Madri: Yudhishthira (Dharma), Bhima (Vayu), Arjuna (Indra), Nakula and Sahadeva (Ashvins). Karna is Kunti's eldest son, by Surya.
+- Draupadi married the five Pandavas. Arjuna + Subhadra: Abhimanyu; his son Parikshit; then Janamejaya.
